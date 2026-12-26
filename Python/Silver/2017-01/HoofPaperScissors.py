@@ -26,11 +26,11 @@ for i in range(1, N + 1):
 	else:
 		S[i] += 1
 
-result = 0
+ans = 0
 
 for i in range(1, N + 1):
 	before = max(H[i], P[i], S[i])
 	after = max(H[N] - H[i], P[N] - P[i], S[N] - S[i])
-	result = max(result, before + after)
+	ans = max(ans, before + after)
 
-print(result)
+print(ans)
