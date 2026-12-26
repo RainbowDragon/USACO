@@ -36,19 +36,19 @@ else:
 
 	best1_gaps.sort(reverse=True)
 
-	result = 0
+	ans = 0
 	if len(best1_gaps) >= 2:
-		result = max(result, min(existing_min, best1_gaps[1]))
+		ans = max(ans, min(existing_min, best1_gaps[1]))
 
 	for i in range(len(ones) - 1):
 		gap = ones[i + 1] - ones[i]
 		if gap >= 3:
-			result = max(result, min(existing_min, gap // 3))
+			ans = max(ans, min(existing_min, gap // 3))
 
 	if left_gap >= 2:
-		result = max(result, min(existing_min, left_gap // 2))
+		ans = max(ans, min(existing_min, left_gap // 2))
 
 	if right_gap >= 2:
-		result = max(result, min(existing_min, right_gap // 2))
+		ans = max(ans, min(existing_min, right_gap // 2))
 
-	print(result)
+	print(ans)
