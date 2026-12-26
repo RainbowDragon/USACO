@@ -19,7 +19,7 @@ for _ in range(N):
 	diff[x1][y2] -= 1
 	diff[x2][y2] += 1
 
-result = 0
+ans = 0
 
 for i in range(MAX_W + 1):
 	for j in range(MAX_W + 1):
@@ -31,6 +31,6 @@ for i in range(MAX_W + 1):
 			diff[i][j] -= diff[i - 1][j - 1]
 
 		if diff[i][j] == K:
-			result += 1
+			ans += 1
 
-print(result)
+print(ans)
