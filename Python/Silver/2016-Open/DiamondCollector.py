@@ -24,8 +24,8 @@ max_after = [0] * (N + 1)
 for i in range(N - 1, -1, -1):
 	max_after[i] = max(max_after[i + 1], can_take[i])
 
-result = 0
+ans = 0
 for i in range(N):
-	result = max(result, can_take[i] + max_after[i + can_take[i]])
+	ans = max(ans, can_take[i] + max_after[i + can_take[i]])
 
-print(result)
+print(ans)
